@@ -1,0 +1,12 @@
+[package]
+name = "example-boids"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+pgfx_wgpu = { path = "../../" }
+pgfx = { git = "https://github.com/tilde35/pgfx", features = ["glam"]}
+winit_single = { git = "https://github.com/tilde35/winit_single", branch = "winit_0_30" }
+glam = "0.32.1"
+fastrand = "2.3.0"
